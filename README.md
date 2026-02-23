@@ -24,4 +24,4 @@ I've worked on four different production projects, from early-stage startups to 
 ▸ Pushed test coverage to 64% on legacy systems
 
 📫 **Reach me:**  
-[Telegram](https://t.me/milena_dev) • [Email](mailto:ma.dev@yandex.ru) 
+[Telegram](https://t.me/milena_dev) • [Email](mailto:ma.dev@yandex.ru) • [LinkedIn](https://www.linkedin.com/in/milena-avakian) 
